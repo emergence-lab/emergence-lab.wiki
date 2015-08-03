@@ -28,3 +28,6 @@
   * [ ] per-process type configuration
 * [ ] role-based access controls
 * [ ] better onboarding
+  * [ ] fill in personal information
+  * [ ] choose organization & lab
+  * [ ] choose initial projects to follow
